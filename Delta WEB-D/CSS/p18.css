@@ -1,0 +1,31 @@
+h2{
+    color: #d56f3e;
+}
+.card{
+    width: 400px;
+    border-radius: 25px;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+    
+}
+img{
+    width: 100%;
+    border-radius: 25px;
+}
+#pets{
+    display: flex;
+    justify-content: space-evenly;
+}
+span{
+    color: #9D6F24;
+}
+h4{
+    text-align: right;
+    color: #3c787e;
+}
+@media( min-width:0)and (max-width:375px){
+    #pets{
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,21 @@
+.akki
+{
+    width:500px;
+    height: 6000px;
+    background-image: url('ak.jpg');
+    background-repeat: no-repeat;
+    background-size:contain;
+
+    /* background-position: center; */
+    border: 3px solid rebeccapurple;
+    background-attachment: scroll;
+
+}
+
+/* 
+body
+{
+    background-image: url('akki.jpg');
+    background-repeat:no-repeat;
+    background-size: contain;
+} */

@@ -1,0 +1,40 @@
+#include<iostream>
+using namespace std;
+
+int getMax(int arr[],int n){
+    int maxi= INT8_MIN;
+    for (int i = 0; i < n; i++)
+    {
+       maxi=max(maxi,arr[i]);
+    }
+    return maxi;
+    }
+    
+
+
+int getMin(int arr[],int n){
+    int mini=INT8_MAX;
+    for (int i = 0; i < n; i++)
+    {
+       mini=min(mini,arr[i]);
+    }return mini;
+    
+}
+int main(){
+    int size;
+    cout<<"Enter the Size of Array"<<endl;
+    cin>>size;
+    int arr[100];
+    cout<<"Enter the Elements of Array one by one"<<endl;
+    for (int i = 0; i < size; i++)
+    {
+        cin>>arr[i];
+    }
+    cout<<"Printing the Array"<<endl;
+    for (int i = 0; i < size; i++){
+        cout<<arr[i]<<" ";
+    }
+    cout<<"Maximum value is "<<getMax(arr,size)<<endl;
+    cout<<"Minimum value is "<<getMin(arr,size)<<endl;
+    
+}

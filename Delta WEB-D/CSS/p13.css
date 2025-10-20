@@ -1,0 +1,38 @@
+ .container{
+    height: 500px;
+    width: 800px;
+    background-color: yellow;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-columns:repeat(3 ,1fr);
+    grid-gap:20px 30px ;
+    /* justify-items: center;
+    align-items: end; */
+    place-items: center;
+
+ }
+ #item{
+    height: 100px;
+    width: 100px;
+    background-color: greenyellow;
+    border: 2px solid black;
+    text-align: center;
+    color: red;
+ }
+ /* .item-one{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    background-color: brown;
+
+ }
+ .item-two{
+    grid-row:1/span3;
+    background-color: aquamarine;
+ } */
+.one{
+    justify-self: right;
+    background-color: aquamarine;
+ }
+ .three{
+    align-self: center;
+ }
